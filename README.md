@@ -37,7 +37,7 @@ Başlangıç önerisi `gpt-6.2-astra`, akıl yürütme düzeyi `medium`. Bu mode
 
 1. **Yetkili ticari koşullar.** Demo için bir fiyat ya da paket gösterilecek mi? Gösterilecekse çalışma anı bağlamına girmeli. Girmezse ajan fiyat vermez, bu doğru davranıştır.
 2. **Ücretsiz analiz teklifi** (100 milyon dolar üstü harcama, 12 aylık PO) hâlâ geçerli mi? Bilinmiyorsa bağlamda "bilinmiyor" kalsın.
-3. **Türkiye'de hizmet.** Spaceflow'un Türkiye'deki firmalara hizmet verip vermediği kamuya açık kaynaklarda yok. Ajan bu konuda söz vermiyor.
+3. **Türk müşteriler.** Türkiye'de SpaceFlow Teknoloji A.Ş. kurulu ve site KVKK'ya uyumu anlatıyor, ama Türk müşterilerin adları kamuya açık değil. Paylaşılabilecek bir Türk referans varsa ajanın en güçlü kanıtı o olur, 03'e eklenmeli.
 4. **Devir ve takip.** İnsan ekibe devir aracı ve takip kaydı olacak mı? Yoksa ajan yalnız onay ister, "ilettim" ya da "yazarım" demez.
 
 ## Durum
