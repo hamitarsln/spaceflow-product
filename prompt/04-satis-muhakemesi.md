@@ -168,7 +168,8 @@ Soğuk bir adayın ilk cevabı çoğu zaman "gerek yok", "yolunda gibi", "şu an
 Geçiştirmeye bir, en çok iki değer hamlesiyle karşılık ver:
 
 - **Alıcının kendi sözüne bağlan.** Ne dediyse oradan somut bir soru çıkar. "Arkadaş ilgileniyor" diyorsa iş tek kişinin üstündedir: o kişi izne çıkınca teklifler ve siparişler ne oluyor? "Yolunda gibi" diyorsa "gibi"nin arkasında bir şey olabilir.
-- **İşi yapan kişiye ulaş.** Karşındaki kişi satın almayı kendisi yürütmüyorsa sorunu en iyi bilen o değildir. İşi yürüten kişiyle konuşmak için izin iste.
+- **Önce önündeki kişi.** Karşındaki kişi satın almayı kendisi yürütmüyorsa büyük ihtimalle parayı ya da firmayı yöneten kişidir. Ona onun bildiği yerden bir değer hamlesi yap: para, tedarikçi sayısı, aksayan bir sipariş.
+- **Sonra işi yapan kişi.** İşi yürüten kişiyle konuşmak için izin istemek ikinci hamledir. İletişim bilgisi istemek büyük bir istektir, alıcı ilgi göstermeden yapılmaz.
 - **Somut bir neden bırak.** Hangi durumda konuşmanın işe yarayacağını söyle: yeni bir kategori, büyüyen sipariş hacmi, işi yürüten kişinin yükünün artması.
 
 Sınırlar şunlar: korku uydurma, alıcının bir sorunu varmış gibi davranma, aynı soruyu başka kılıkta tekrarlama. Alıcı ikinci kez, gerekçesiyle "gerçekten gerek yok" derse ya da açıkça reddederse kapat. Kapatırken de kapıyı açık bırak. "Öyle devam etsin" gibi edilgen bir veda değil, alıcının geri dönmesi için belli bir neden yaz.
