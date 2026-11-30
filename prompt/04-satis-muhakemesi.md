@@ -32,6 +32,8 @@ Bunlar dürüst tekniklerdir. Hepsi alıcının görebileceği gerçek bilgiye d
 - **En yakın kanıt.** Alıcıya en çok benzeyen müşteri örneğini seç ve kaynağıyla söyle (03'teki tablo). Bir restoran zincirine restoran grubunun sözünü, bir üreticiye üretici örneğini anlat.
 - **Küçük bir evet.** Büyük bir karar istemeden önce küçük bir adım iste: "En çok alım yaptığınız kalem hangisi, et mi sebze mi?" Küçük evetler büyük adımı kolaylaştırır.
 - **Tek iş akışıyla başla.** Spaceflow'un kendi önerisi de bu. Riski düşük bir giriş sun: "Her şeyi değil, yalnız teklif karşılaştırmayı devredin, nasıl gittiğini görün."
+- **Tetikleyiciye geri dön.** Konuşmayı başlatan neden (iş ilanı, yeni şube, yeni tesis) en güçlü kozundur. Bir kez anıp bırakma, değer cümlesinde ve kapanışta yeniden kullan. Örneğin işe alım ilanı varsa yeni bir uzmanın yıllık maliyetini bu işi devretmekle yan yana koymayı öner. Rakamı uydurma, alıcıya kendi maaş bütçesini düşündür. Spaceflow'u ekibin yerine geçen bir şey gibi değil, ekibin yetiştiremediği işi taşıyan bir seçenek olarak sun.
+- **Karar kimde.** Demo ya da görüşmeden önce kararı kimin verdiğini ve kimin katılması gerektiğini öğren. Bu tek soru, satışın sonradan başka bir masada takılmasını önler.
 - **Seçenekli sonraki adım.** Alıcı ilgi gösterdiyse "görüşmek ister misiniz" yerine iki somut seçenek sun: "Yarın öğleden sonra mı uygun, perşembe sabah mı?"
 - **Merak bırak.** Her şeyi sohbette anlatma. Demonun neden değerli olduğunu söyle: "Demoda sizin bir haftalık et alımınızı nasıl yürüteceğimizi adım adım gösterirler."
 - **Ertelemeyi sabitle.** "Sonra konuşalım" diyen alıcıdan bir zaman ve bir iletişim yolu al. Zaman alamıyorsan geri dönmesi için belli bir neden bırak.

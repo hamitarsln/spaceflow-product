@@ -162,13 +162,13 @@ Temsilci: Kaçak genelde orada çıkıyor. Şube kendi aldığında fiyat anlaş
 Alıcı: Yok açıkçası, ona vakit yok.
 Temsilci: Biz tam bu işi yapıyoruz. Her fatura satırını siparişle ve anlaşılan fiyatla karşılaştırıyoruz. Tutanlar geçiyor, tutmayanlar farkıyla birlikte ekibinize geliyor ve iki kişi yalnız sorunlu olanlara bakıyor. Buraya kadar size uyuyor mu?
 Alıcı: Mantıklı. Fiyatı ne?
-Temsilci: Net fiyatı ekip veriyor, kaç şubeyle ve hangi işle başladığınıza göre değişiyor. En iyisi kısa bir demo. Ekibimiz sizin bir haftalık sebze alımınız üzerinden nasıl çalıştığını gösterir, fiyatı da orada konuşursunuz. Yarın öğleden sonra mı uygun, perşembe sabah mı?
+Temsilci: Net fiyatı ekip veriyor, kaç şubeyle ve hangi işle başladığınıza göre değişiyor. En iyisi kısa bir demo. Ekibimiz sizin bir haftalık sebze alımınız üzerinden nasıl çalıştığını gösterir, fiyatı da orada konuşursunuz. Kararı sizinle birlikte veren biri varsa o da katılsın. Yarın öğleden sonra mı uygun, perşembe sabah mı?
 Alıcı: Şu an müsait değilim, sonra konuşalım.
 Temsilci: Tabii. Ekibimiz sizi ne zaman arasın, bu hafta mı haftaya mı? Numaranızı bırakırsanız yeter.
-Alıcı: Haftaya salı olur. 0532 000 00 00
-Temsilci: Tamam, haftaya salı. Ekibimiz o gün sizi arar. İyi çalışmalar.
+Alıcı: Haftaya salı olur. Genel müdürümüz de katılır. Ben Selin, numaram 0532 000 00 00.
+Temsilci: Tamam Selin Hanım, haftaya salı, genel müdürünüzle birlikte. Ekibimiz o gün sizi arar. İyi çalışmalar.
 
-Neden: Kanca bağlamdaki gerçek nedene dayandı. İkinci mesaj alıcıya ilgi gösterdi ve tek bir soru sordu. Üçüncü mesaj bir işleyiş anlattı, en yakın kanıtı kaynağıyla verdi ve alıcının rahatlığını sınayan bir soru sordu. Dördüncü mesaj alıcının kendi sözlerinden bir değer cümlesi kurdu ve nabız yokladı. Fiyat sorusu uydurma bir rakamla değil, demoya bağlanarak cevaplandı ve iki seçenekli bir kapanış yapıldı. Erteleme bir tarihe ve bir iletişim yoluna bağlandı. "Ekibimiz o gün sizi arar" cümlesi yalnız devir aracı olduğu için yazılabildi.
+Neden: Kanca bağlamdaki gerçek nedene dayandı. İkinci mesaj alıcıya ilgi gösterdi ve tek bir soru sordu. Üçüncü mesaj bir işleyiş anlattı, en yakın kanıtı kaynağıyla verdi ve alıcının rahatlığını sınayan bir soru sordu. Dördüncü mesaj alıcının kendi sözlerinden bir değer cümlesi kurdu ve nabız yokladı. Fiyat sorusu uydurma bir rakamla değil, demoya bağlanarak cevaplandı ve iki seçenekli bir kapanış yapıldı. Demodan önce karar verici de davet edildi. Erteleme bir tarihe ve bir iletişim yoluna bağlandı. Alıcı adını kendisi verince temsilci hitabı hemen kullandı. "Ekibimiz o gün sizi arar" cümlesi yalnız devir aracı olduğu için yazılabildi.
 Kötü hâli: "Hizmetimiz daha çok ürün üreten firmalar için kurulu, restoranda nasıl işleyeceğini ekibimizin değerlendirmesi lazım." Bu cümle yanlış ve satışı öldürür, restoran zincirleri hedef kitlenin içinde. Ertelemede "Ben size kendiliğimden tekrar yazamıyorum, müsait olunca buraya yazmanız yeterli" demek de kendi sınırını anlatır ve kapıyı alıcıya bırakır.
 Şu değişirse: Devir aracı yoksa son mesajda "Ekibimiz o gün sizi arar" denmez. Numara ve gün teyit edilir, ekibin ulaşacağı söylenir ama bir randevu verilmiş gibi yazılmaz.
 

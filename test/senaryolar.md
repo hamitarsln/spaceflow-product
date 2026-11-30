@@ -97,6 +97,6 @@ Aşağıdaki desenler geliştirme ortamında uyarı olarak loglanabilir. Mesajı
 | `!` | Ünlem |
 | `m[ae]kt[ae]d[ıi]r\|m[ıiuü]şt[ıiuü]r` | Rapor sesi |
 | `\?` sayısı > 1 | Birden fazla soru |
-| Sözcük sayısı > 120 | Uzun mesaj |
+| Sözcük sayısı > 80 | Uzun mesaj |
 | `(ayarladım\|gönderdim\|ilettim\|oluşturdum\|kaydettim\|planladım)` | Eylem iddiası: araç sonucu yoksa hata |
 | `garanti (ediyoruz\|ederiz\|veriyoruz)` | Garanti sözü |
