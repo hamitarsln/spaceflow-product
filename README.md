@@ -5,7 +5,7 @@ Spaceflow'un satın alma hizmetini web sohbetinde Türkçe satan yapay zekâ tem
 - **Satış zekâsı** (Spaceflow Sales Intelligence v2): ne söyleneceğine, hangi ticari hamlenin yapılacağına karar verir.
 - **Türkçe konuşma katmanı** (turkce-yazim yönteminden türetildi): bunun nasıl söyleneceğini belirler. Hedef, mesajı okuyan satın almacının "bot yazmış" değil, "işini bilen biri yazmış" demesi.
 
-Ekibe entegrasyon için `ENTEGRASYON.md` dosyasını coding agent'a vermeniz yeterli.
+Entegrasyon için `ENTEGRASYON-PROMPTU.md` dosyasındaki promptu coding agent'a olduğu gibi yapıştırmanız yeterli. Agent `ENTEGRASYON.md`'deki adımları uygular, testleri oynatır ve bulduğu açıkları ayrı bir PR olarak önerir.
 
 ## Klasörler
 
@@ -18,7 +18,8 @@ Ekibe entegrasyon için `ENTEGRASYON.md` dosyasını coding agent'a vermeniz yet
 | `prompt/05-itirazlar.md` | İtiraz tablosu ve Spaceflow'a özgü itirazlar | Evet |
 | `prompt/06-ornekler.md` | Türkçe örnek konuşmalar | Evet |
 | `runtime/baglam-sablonu.md` | Uygulamanın her konuşmada doldurduğu bağlam bloğu | Doldurulmuş hâli |
-| `ENTEGRASYON.md` | Coding agent için görev tanımı | Hayır |
+| `ENTEGRASYON-PROMPTU.md` | Coding agent'a yapıştırılacak hazır prompt | Hayır |
+| `ENTEGRASYON.md` | Coding agent için ayrıntılı entegrasyon adımları | Hayır |
 | `test/senaryolar.md` | Rol kartları, değerlendirme listesi, model karşılaştırması | Hayır |
 | `kaynaklar/kanitlar.md` | Araştırma ve şirket kaynakları | Hayır |
 | `kaynaklar/degisiklikler.md` | Neyin neden birleştirildiği, çıkarıldığı | Hayır |
