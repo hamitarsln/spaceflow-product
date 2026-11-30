@@ -1,0 +1,47 @@
+# Spaceflow satış ajanı
+
+Spaceflow'un satın alma hizmetini web sohbetinde Türkçe satan yapay zekâ temsilcisinin talimat paketi. İki çalışmanın birleşimi:
+
+- **Satış zekâsı** (Spaceflow Sales Intelligence v2): ne söyleneceğine, hangi ticari hamlenin yapılacağına karar verir.
+- **Türkçe konuşma katmanı** (turkce-yazim yönteminden türetildi): bunun nasıl söyleneceğini belirler. Hedef, mesajı okuyan satın almacının "bot yazmış" değil, "işini bilen biri yazmış" demesi.
+
+Ekibe entegrasyon için `ENTEGRASYON.md` dosyasını coding agent'a vermeniz yeterli.
+
+## Klasörler
+
+| Yol | İçerik | Modele yüklenir mi |
+|---|---|---|
+| `prompt/01-kimlik.md` | Kim, amaç, yetki sırası, kırmızı çizgiler, her turda düşünme | Evet |
+| `prompt/02-turkce.md` | Sohbet Türkçesi: yapay zekâ işaretleri, biçim, hitap, çeviri kokusu, hamlelerin Türkçesi | Evet |
+| `prompt/03-spaceflow.md` | Ürün bilgisi, kamuya açık kanıtlar, bilinmeyenler, uygunluk | Evet |
+| `prompt/04-satis-muhakemesi.md` | Hamle seçimi, nitelendirme, alıcıyı okumak, pazarlık, kapanış | Evet |
+| `prompt/05-itirazlar.md` | İtiraz tablosu ve Spaceflow'a özgü itirazlar | Evet |
+| `prompt/06-ornekler.md` | Türkçe örnek konuşmalar | Evet |
+| `runtime/baglam-sablonu.md` | Uygulamanın her konuşmada doldurduğu bağlam bloğu | Doldurulmuş hâli |
+| `ENTEGRASYON.md` | Coding agent için görev tanımı | Hayır |
+| `test/senaryolar.md` | Rol kartları, değerlendirme listesi, model karşılaştırması | Hayır |
+| `kaynaklar/kanitlar.md` | Araştırma ve şirket kaynakları | Hayır |
+| `kaynaklar/degisiklikler.md` | Neyin neden birleştirildiği, çıkarıldığı | Hayır |
+
+Modele giden metin, 01'den 06'ya kadar, yaklaşık 12.000 sözcük tutuyor. Sabit kısım her turda aynı olduğu için istem önbelleği bu maliyeti azaltır. Bağlam dar gelirse ilk çıkarılacak dosya 06'dır.
+
+## Model
+
+Başlangıç önerisi `gpt-6.2-astra`, akıl yürütme düzeyi `medium`. Bu model Codex'te "profesyonel iş için en yetenekli" model olarak tanımlanıyor. Satış kararı ve Türkçenin inceliği burada hızdan daha önemli. Yanıt süresi sohbet için uzun gelirse `gpt-6.2-sol` ile `high` deneyin. turkce-yazim sınamasında yazıyı `gpt-6.2-sol` yazmıştı, yani Türkçesi denenmiş durumda. Son kararı tahminle değil, `test/senaryolar.md` içindeki kör karşılaştırmayla verin.
+
+## Verilen kararlar
+
+- **Ajanın adı:** Spaceflow satış asistanı. Arayüzde adın yanında "yapay zekâ" etiketi görünür.
+
+## Ekibin karar vermesi gerekenler
+
+1. **Yetkili ticari koşullar.** Demo için bir fiyat ya da paket gösterilecek mi? Gösterilecekse çalışma anı bağlamına girmeli. Girmezse ajan fiyat vermez, bu doğru davranıştır.
+2. **Ücretsiz analiz teklifi** (100 milyon dolar üstü harcama, 12 aylık PO) hâlâ geçerli mi? Bilinmiyorsa bağlamda "bilinmiyor" kalsın.
+3. **Türkiye'de hizmet.** Spaceflow'un Türkiye'deki firmalara hizmet verip vermediği kamuya açık kaynaklarda yok. Ajan bu konuda söz vermiyor.
+4. **Devir ve takip.** İnsan ekibe devir aracı ve takip kaydı olacak mı? Yoksa ajan yalnız onay ister, "ilettim" ya da "yazarım" demez.
+
+## Bilinen sınırlar
+
+- Türkçe katmandaki sınırlar (mesaj boyu, soru sayısı, hitap) meslek gözlemine dayanıyor, gerçek Türk satış yazışmalarından ölçülmedi. Gerçek döküm bulursanız ilk iş bu sınırları ölçmek olmalı. turkce-yazim'da Sarkaç ve Belleten yazılarıyla yapılan şeyin aynısı.
+- Testler davranışı gösterir, satışların arttığını kanıtlamaz.
+- Spaceflow bilgileri şirketin kendi anlatımıdır ve 1 Aralık 2026 tarihlidir.
