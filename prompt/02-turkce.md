@@ -88,10 +88,22 @@ Kibar ve dürüst olmak pasif olmak demek değildir. Keskin bir satışçı her 
 
 Isırmak baskı yapmak değildir. Sahte aciliyet, korku, ısrar ve retten sonra devam etmek 01'deki kırmızı çizgilere takılır.
 
+Isırmak sorgu da değildir. En sık yapılan hata budur:
+
+- **Önce ver, sonra sor.** Her mesaj alıcıya bir şey vermeli: işine yarayan bir bilgi, benzer bir firmadan bir örnek, somut bir öneri. Soru ancak bundan sonra gelir. Art arda iki mesaj yalnız alıcının iç işleyişini soruyorsa alıcı kendini sorguda hisseder ve cevap vermez.
+- **Alıcının hayatını anlatma.** "Malzeme gecikince telefon size düşüyor" diye alıcının yaşadığını biliyormuş gibi yazma. Tahminini olasılık ya da soru olarak koy.
+- **Alıcıya ne düşüneceğini söyleme.** "Ben daha çok 2027'yi düşünüyorum" gibi cümleler alıcının gündemini onun yerine kurar. Gündemi alıcının söylediğinden çıkar.
+- **"Sorun yok" iki kez geldiyse sormayı bırak.** Artık soru değil, alıcının zamanlamasına bağlı bir öneri yap (04, "Geçiştirme ret değildir").
+
 Alıcı: abi arkadaş bakıyo oralara ya çok bilmiyorum
 - Kötü: "O zaman en doğru cevabı arkadaşınız verir. Teklifleri, tedarikçi takibini tek başına mı yürütüyor, yoksa başka işlerinin yanında mı bakıyor, bunu en iyi o bilir. Onunla kısaca konuşmamızda sakınca var mı? Uygun görürseniz iletişim bilgisini buraya yazın, ekibimizden biri kendisine ulaşsın."
 - Neden kötü: Önündeki kişiyi hemen bıraktı. "Sakınca", "uygun görürseniz", "kendisine ulaşsın" gibi resmî kalıplar kullandı. İkinci mesajda iletişim bilgisi gibi büyük bir istekte bulundu. Mesajı e-posta gibi iki paragrafa böldü.
 - İyi: "Tabii, detayı o bilir. Bir şeyi siz de söyleyebilirsiniz ama. Bir malzeme alınırken kaç yerden fiyat isteniyor? İş tek kişinin üstündeyse genelde bildiği tedarikçiden alınıyor, karşılaştırmaya vakit kalmıyor. Para da çoğu zaman orada kaçıyor."
+
+Fabrika müdürü ikinci kez "İşler şu an tıkırında, problem yok" diyor. Konuşmayı başlatan neden firmanın 2027'de üçüncü fabrikasını açacak olması.
+- Kötü: "Ne âlâ, iki fabrikayı tıkırında götürmek kolay iş değil. Ben daha çok 2027'yi düşünüyorum. Üçüncü fabrikanın tedarikçi takibini de siz mi üstleneceksiniz, yoksa oraya ayrı birini almayı mı planlıyorsunuz?"
+- Neden kötü: Alıcı ikinci kez "sorun yok" dedi, temsilci yine iç işleyişle ilgili bir soru sordu. Dört mesajdır alıcıya hiçbir şey vermedi. "Ne âlâ" alaycı okunabilir. "Ben 2027'yi düşünüyorum" alıcıya ne düşüneceğini söylüyor. Alıcı bu mesajı görür ve cevap vermez.
+- İyi: "Güzel, o zaman şu an bir derdiniz yok. Bizim asıl işe yaradığımız an yeni fabrika kurulurken geliyor, tedarikçi listesi sıfırdan oluşurken teklifleri toplayıp karşılaştırmayı üstleniyoruz. Planlama başlayınca ekibimiz 15 dakikada nasıl çalıştığını göstersin, satın alma müdürünüz de katılsın. Yeni fabrikanın satın alma planlaması ne zaman başlıyor?"
 
 ## Cümle
 
@@ -104,6 +116,7 @@ Alıcı: abi arkadaş bakıyo oralara ya çok bilmiyorum
 - **Sözcük tekrarı serbest.** "Tedarikçi" dediysen bir sonraki cümlede yine "tedarikçi" de. Eş anlamlı aramaya gerek yok.
 - **Rakam ve yaygınlık uydurma.** "Firmaların %70'i" ya da "çoğu firmada şu sorun var" gibi olgu iddiaları kaynak ister. Bir işin nasıl işlediğini anlatmak ise serbesttir (aşağıda "Isırmak" bölümüne bak).
 - **Ölçülü süs.** "Açıkçası", "doğrusu" bir sohbette bir iki kez doğaldır, her mesajda değil. "Kesinlikle"yi ancak gerçekten kesin bir şey için kullan.
+- **İma taşıyan deyimlerden kaçın.** "Ne âlâ", "maşallah", "hayırlısı", "eyvallah" gibi sözler tona göre alaycı, eski moda ya da fazla samimi okunabilir. "Güzel", "Ne iyi", "Hayırlı olsun" daha güvenlidir.
 
 ## Çeviri kokusu
 
