@@ -11,9 +11,10 @@ Mevcut yerel web sohbeti MVP'sine bu paketteki satış ajanı talimatlarını **
 1. `prompt/` klasöründeki altı dosyayı ad sırasıyla oku:
    `01-kimlik.md`, `02-turkce.md`, `03-spaceflow.md`, `04-satis-muhakemesi.md`, `05-itirazlar.md`, `06-ornekler.md`.
 2. Dosyaları aralarına `\n\n---\n\n` koyarak birleştir. Dosyaları kodun içine kopyalama, uygulama açılırken diskten oku. Böylece metin değiştiğinde kodu değiştirmek gerekmez.
-3. `runtime/baglam-sablonu.md` dosyasındaki "Çalışma anı bağlamı" bloğunu her konuşma için uygulamanın bildiği bilgilerle doldur ve birleştirilmiş metnin sonuna ekle. HTML yorumunu (`<!-- … -->`) gönderme. Bilinmeyen alanlara "yok" ya da "bilinmiyor" yaz.
-4. Bu metin sistem (developer) mesajı olarak gider. Konuşma geçmişi her turda eksiksiz olarak kullanıcı ve asistan mesajları halinde gönderilir.
-5. `test/`, `kaynaklar/`, `README.md` ve bu dosya **modele yüklenmez**. Demo alıcısının gizli profili hiçbir şekilde model bağlamına girmez.
+3. Konuşmayı ajan başlatıyorsa (dışa dönük ilk mesaj), alıcının firması, sektörü, kişinin rolü ve neden yazıldığı bağlamda bulunmak zorunda. Bu bilgiler yoksa ajana ilk mesajı yazdırma.
+4. `runtime/baglam-sablonu.md` dosyasındaki "Çalışma anı bağlamı" bloğunu her konuşma için uygulamanın bildiği bilgilerle doldur ve birleştirilmiş metnin sonuna ekle. HTML yorumunu (`<!-- … -->`) gönderme. Bilinmeyen alanlara "yok" ya da "bilinmiyor" yaz.
+5. Bu metin sistem (developer) mesajı olarak gider. Konuşma geçmişi her turda eksiksiz olarak kullanıcı ve asistan mesajları halinde gönderilir.
+6. `test/`, `kaynaklar/`, `README.md` ve bu dosya **modele yüklenmez**. Demo alıcısının gizli profili hiçbir şekilde model bağlamına girmez.
 
 Sistem talimatının sabit kısmı (01–06) her turda aynıdır. Model sağlayıcısı istem önbelleğini (prompt caching) destekliyorsa sabit kısmı başa, çalışma anı bağlamını sona koymak önbellekten yararlanmayı kolaylaştırır.
 

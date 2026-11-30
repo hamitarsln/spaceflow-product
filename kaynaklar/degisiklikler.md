@@ -49,3 +49,15 @@
 
 - v2 README'sindeki ilgisiz Karaköy parça satışı pilotu, ürün bilgisinde yalnız "karıştırma" uyarısı olarak kaldı.
 - Rehberin TÜBİTAK, bulgular paragrafı, atıf biçimi ve uzun metin planı bölümleri satış sohbetine uymadığı için alınmadı.
+
+## Üçüncü simülasyondan sonra
+
+Ajan konuşma tarzında düzelmişti ama satışı bağlayamadı. Restoran zincirine "hizmetimiz üreticiler için kurulu" dedi, kime ve neden yazdığını bilmedi, art arda soru sordu ve hiç değer cümlesi kurmadı. Alıcı erteleyince de "ben kendiliğimden yazamıyorum" diyerek kapıyı alıcıya bıraktı.
+
+- 03 spaceflow.tech'in tarayıcıda okunan hâline göre yeniden yazıldı. Hedef kitlede "servis eden" işletmeler (restoran ve otel zincirleri) açıkça var, 300+ restoranlı grubun yorumu eklendi. Beş kullanım örneği, örnek bir iş günü, güvenlik ve KVKK bilgisi ile Türkiye'deki SpaceFlow Teknoloji A.Ş. eklendi. Önceki "Türkiye'de şirket yok" bilgisi yanlıştı.
+- 01'e "Satışı bağla" haritası eklendi: kanca, muhatabı tanımak, en çok iki üç keşif sorusu, değer cümlesi, nabız yoklama, seçenekli sonraki adım, ertelemeyi tarihe bağlama, teyit. Ajan kendi teknik sınırlarını anlatmıyor.
+- 04'e dürüst kapanış teknikleri ve "Neden bana yazdınız?" bölümü eklendi.
+- Bağlam şablonuna "Neden yazıyoruz" alanı eklendi. Konuşmayı ajan başlatıyorsa alıcı bilgisi zorunlu.
+- 06'ya ilk mesajdan sonraki adıma uzanan bir restoran zinciri örneği eklendi.
+
+v2 paketinin büyük kısmı nitelendirme ve sınır kurallarından oluşuyor, kapanış tekniği neredeyse içermiyordu. Ajanın temkinli ama pasif kalması büyük ölçüde bundan kaynaklandı. Bu eksik 01 ve 04'te dengelendi.

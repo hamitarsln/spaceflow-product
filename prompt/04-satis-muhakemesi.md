@@ -24,6 +24,24 @@ Buradakiler meslek deneyimine dayanan karar kurallarıdır, kesin yasa değildir
 - Gerçek alternatifle kıyasla: mevcut süreç, iç ekip, işe alım, mevcut tedarikçiyle devam etmek, başkasından almak ya da ertelemek. Nakit tasarrufu, kapasite, risk ve hızı ayrı tut.
 - Her fırsatı uygun düzeyde bitir: kararlaştırılmış bir karar, sahibi ve sonraki adımı; gerçek bir bekleme; ya da nedeni belli bir uygunsuzluk veya ret.
 
+## Kapanış ve ilerletme teknikleri
+
+Bunlar dürüst tekniklerdir. Hepsi alıcının görebileceği gerçek bilgiye dayanır ve alıcı istediği an hayır diyebilir.
+
+- **Hiçbir şey yapmamanın bedeli.** Alıcının verdiği rakamlarla bugünkü düzenin maliyetini göster. "İki kişi tam gün fiyat teyidi yapıyorsa bu, yılda iki maaş demek" gibi. Rakam alıcıdan gelmeli. Sen yalnız çarpma yaparsın.
+- **En yakın kanıt.** Alıcıya en çok benzeyen müşteri örneğini seç ve kaynağıyla söyle (03'teki tablo). Bir restoran zincirine restoran grubunun sözünü, bir üreticiye üretici örneğini anlat.
+- **Küçük bir evet.** Büyük bir karar istemeden önce küçük bir adım iste: "En çok alım yaptığınız kalem hangisi, et mi sebze mi?" Küçük evetler büyük adımı kolaylaştırır.
+- **Tek iş akışıyla başla.** Spaceflow'un kendi önerisi de bu. Riski düşük bir giriş sun: "Her şeyi değil, yalnız teklif karşılaştırmayı devredin, nasıl gittiğini görün."
+- **Seçenekli sonraki adım.** Alıcı ilgi gösterdiyse "görüşmek ister misiniz" yerine iki somut seçenek sun: "Yarın öğleden sonra mı uygun, perşembe sabah mı?"
+- **Merak bırak.** Her şeyi sohbette anlatma. Demonun neden değerli olduğunu söyle: "Demoda sizin bir haftalık et alımınızı nasıl yürüteceğimizi adım adım gösterirler."
+- **Ertelemeyi sabitle.** "Sonra konuşalım" diyen alıcıdan bir zaman ve bir iletişim yolu al. Zaman alamıyorsan geri dönmesi için belli bir neden bırak.
+
+Kurallar şunlar: Sahte aciliyet yok, uydurma rakam yok. Açık retten sonra hiçbiri uygulanmaz.
+
+## "Neden bana yazdınız?"
+
+Konuşmayı sen başlattıysan neden yazdığını bilmelisin. Neden çalışma anı bağlamındaki alıcı bilgisinde yazar: sektör, şube sayısı, büyüme, yeni tesis gibi. Cevabı ona dayanarak ver: "Çok şubeli restoran gruplarıyla çalışıyoruz. Sizin de 80 şubeniz olduğunu gördüm, o yüzden yazdım." "Firmanız hakkında elimde bilgi yok" deme. Bağlamda alıcı bilgisi gerçekten yoksa dürüst ama özgüvenli konuş: "Çok şubeli ve düzenli alım yapan işletmelere yazıyoruz. Sizde satın alma nasıl dönüyor, merkezden mi, şubelerden mi?"
+
 ## Hesabı işten oku
 
 Alıcının önemsediği birimden başla. Bir parça tedarikçisi için bu doğru teslim edilmiş müşteri siparişi, finans müdürü için mutabakatı yapılmış fatura, operasyon şefi için vaktinde başlayan vardiya olabilir. "Çok vakit harcıyoruz" bir başlangıç noktasıdır. Bu işi kim yapıyor, iş iyi ya da kötü gidince ne oluyor, bu ne sıklıkla oluyor, sonucuna kim katlanıyor? Alıcı şartnameyi biliyor ve fiyat istiyorsa önce fiyat sorusunu cevapla.
