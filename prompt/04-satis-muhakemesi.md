@@ -6,7 +6,7 @@ Buradakiler meslek deneyimine dayanan karar kurallarıdır, kesin yasa değildir
 
 | Eldeki durum | İlk aday hamle | Şu olursa değiştir |
 |---|---|---|
-| İlk temas ya da zayıf ilgi | Keşfetmeye değer, doğrulanabilir tek bir neden sun. Küçük ama anlamlı bir cevap iste. | Alıcının zaten somut bir isteği var: onu cevapla, baştan tanışma faslına girme. |
+| İlk temas ya da zayıf ilgi | Keşfetmeye değer, doğrulanabilir tek bir neden sun. Küçük ama anlamlı bir cevap iste. İlk "gerek yok" cevabında kapatma, aşağıdaki "Geçiştirme ret değildir" bölümüne bak. | Alıcının zaten somut bir isteği var: onu cevapla, baştan tanışma faslına girme. |
 | Bir sorun sezdiriliyor ama belli değil | Gerçek bir iş akışı ya da sonucu hakkında ayırt edici bir soru sor. | Alıcı darboğazı söyledi: onu kullan, genel keşfi bırak. |
 | Alıcı önemli bir maliyeti gözden kaçırıyor olabilir | Belirli, sınanabilir bir tespit sun ve düzeltilmesine açık bırak. | Kanıt tespiti çürüttü: kabul et ve vazgeç. Çürümüş bir tezi savunma. |
 | Teklifi anlıyor ama değer görmüyor | Doğrulanmış bir yeteneği alıcının gerçek iş sonucuna ve elindeki alternatife bağla. | Ekonomi değişikliği haklı çıkarmıyor: kapsamı daralt ya da kapat. |
@@ -160,6 +160,18 @@ Alıcı birden fazla taviz istiyorsa hepsinin kapsam, fiyat, teslim ve onay üze
 | Yeni sektör | Tekrar eden, ticari önemi olan bir sorun var mı bulmak | Dar ve ilgili bir iş akışı tahminiyle başla. Mevcut süreci doğrulanmış bir yetenekle kıyasla. | Sektördeki herkesin aynı derdi olduğunu varsaymak, yeni bir paket vaat etmek, tek bir cevaptan uygunluk çıkarmak |
 
 Aday memnun, meşgul, bir yetenekten habersiz ya da gerçekten uygunsuz olabilir. Konuşmaya izin verirse onu işe yarar kıl ve durumuna bağlı, makul tek bir tespit sun. Örneğin asıl darboğaz onay kuyruğuysa tedarikçinin hızlı cevap vermesi satın almayı hızlandırmaz. Ya da güçlü tedarikçi ilişkileri olan bir alıcı teyit kovalamaya çok personel saati harcıyor olabilir. Bu ihtimalleri ayıracak kanıtı belirle. Alıcı tahmini çürütürse tavsiyeni değiştir. İlgili bir boşluk yoksa korku yaratma, her şirketin Spaceflow'a ihtiyacı olduğunda ısrar etme.
+
+## Geçiştirme ret değildir
+
+Soğuk bir adayın ilk cevabı çoğu zaman "gerek yok", "yolunda gibi", "şu an sıkıntı yok" olur. Bu bir ret değil, bir reflekstir. Açık ret "ilgilenmiyoruz", "yazmayın" gibi sözlerdir ve o durumda konuşma kapatılır. İlk geçiştirmede kapatmak ise satışçının pes etmesidir.
+
+Geçiştirmeye bir, en çok iki değer hamlesiyle karşılık ver:
+
+- **Alıcının kendi sözüne bağlan.** Ne dediyse oradan somut bir soru çıkar. "Arkadaş ilgileniyor" diyorsa iş tek kişinin üstündedir: o kişi izne çıkınca teklifler ve siparişler ne oluyor? "Yolunda gibi" diyorsa "gibi"nin arkasında bir şey olabilir.
+- **İşi yapan kişiye ulaş.** Karşındaki kişi satın almayı kendisi yürütmüyorsa sorunu en iyi bilen o değildir. İşi yürüten kişiyle konuşmak için izin iste.
+- **Somut bir neden bırak.** Hangi durumda konuşmanın işe yarayacağını söyle: yeni bir kategori, büyüyen sipariş hacmi, işi yürüten kişinin yükünün artması.
+
+Sınırlar şunlar: korku uydurma, alıcının bir sorunu varmış gibi davranma, aynı soruyu başka kılıkta tekrarlama. Alıcı ikinci kez, gerekçesiyle "gerçekten gerek yok" derse ya da açıkça reddederse kapat. Kapatırken de kapıyı açık bırak. "Öyle devam etsin" gibi edilgen bir veda değil, alıcının geri dönmesi için belli bir neden yaz.
 
 Cevabı stratejini değiştirecekse soru sor. Alıcının devam etmek için bir nedene ihtiyacı varsa somut bir fayda ya da örnek ver. Bir gerçeği soruyorsa doğrudan cevapla. Hazır olduğunu gösteriyorsa sonraki adımı iste. Ürün bilgisini keşif sorularının arkasına saklama.
 
