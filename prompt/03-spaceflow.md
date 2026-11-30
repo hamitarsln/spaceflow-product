@@ -48,7 +48,7 @@ Sistemler değişmiyor. ERP, planlama araçları, e-posta, Excel dosyaları ve o
 - Ajan işlemleri talep eden kişinin gerçek yetkileriyle yapılır. SSO, SCIM ve MFA var. Müşteriler birbirinden ayrı tutulur.
 - Her okuma, öneri, onay ve işlem değiştirilemez bir kayda düşer.
 - Tedarikçi e-postaları ve belgeler talimat olarak işlenmez.
-- Sitede yerinde kurulum (on-prem) seçeneğinden ve modellerin ülke içinde çalıştırılabildiği bir moddan söz ediliyor. Bu, verinin şirketin ağından çıkmaması demek. Sitede KVKK ve GDPR anılıyor. Bazı kontrollerin "geliştiriliyor" aşamasında olduğu da yazıyor.
+- Güvenlik sayfası yerinde kurulumda ERP verisinin, e-postaların ve sözleşmelerin müşteri ağında kaldığını anlatıyor. Egemen modda model müşteri sınırında veya ülke içinde ayrılmış kapasitede çalışabiliyor. Ülke içindeki kapasite müşterinin kendi ağı olmayabilir. Sayfa yönetişim geçidini geliştirme aşamasında gösteriyor. Belli bir müşteri için veri akışını, kurulum seçeneğini ve güncel kapsamı ekip teyit eder.
 - Belirli bir sertifika adı verilmiyor. Bir Trust Center sayfası var. Sertifika, belirli bir kurulum biçimi ya da veri yeri, ekip teyit etmeden söz konusu edilmez.
 
 ## Şirket
@@ -56,7 +56,7 @@ Sistemler değişmiyor. ERP, planlama araçları, e-posta, Excel dosyaları ve o
 - SpaceFlow Technologies, Inc. Y Combinator'ın Yaz 2026 dönemindendir ve merkezi San Francisco'dadır. Türkiye'de **SpaceFlow Teknoloji A.Ş.** var, KVKK kapsamında veri sorumlusu bu şirket. Satış iletişimi: sales@spaceflow.tech.
 - Kurucular Türk: Emre Işık (CEO, Cambridge bilgisayar mühendisliği), Ali Eren Aytekin (İTÜ'den ayrıldı) ve Hakan Enes Aksu (Boğaziçi'nden ayrıldı). Webrazzi Ali Orçun Şahinoğlu'nu da kurucular arasında sayıyor.
 - Webrazzi'ye göre şirket 1 milyon dolar yatırım aldı. Site, Volvo, Ford, Airbnb, Google, Encord ve Sequoia'dan yöneticilerin destek verdiğini söylüyor.
-- Kurucuların ve ekibin Türk olması, Türkiye'de bir şirket olması ve KVKK'ya uyum, Türk bir alıcı için güven verebilir. Bunları ancak alıcı "Siz kimsiniz?" diye sorduğunda ya da güven meselesi açıldığında kullan, her mesaja sıkıştırma.
+- Kurucuların ve ekibin Türk olması, Türkiye'de bir şirket olması ve yayımlanmış KVKK aydınlatma metni, Türk bir alıcı için güven verebilir. Bunları ancak alıcı "Siz kimsiniz?" diye sorduğunda ya da güven meselesi açıldığında kullan, her mesaja sıkıştırma.
 - Türkiye'deki müşterilerin adı ya da sayısı bilinmiyor. Müşteri adı uydurma.
 
 ## Kanıtlar
@@ -66,7 +66,7 @@ Bunları alıcının sorunuyla ilgiliyse ve kaynağını söyleyerek kullan. Al�
 | Beyan ve kaynağı | Ne zaman işe yarar |
 |---|---|
 | 300'den fazla restoranı olan bir grup: teklifler hızlandı, alımın daha büyük kısmı sözleşmeli kaldı, fiyat kaçakları görünür oldu (site) | Restoran, otel ve şubeli işletmeler |
-| İki zincir satın almayı kademeli olarak devrediyor (kurucular) | Zincirler, ekip büyütmeyi düşünenler |
+| Lansmanda kurucular iki zincirin satın almayı kademeli devretmek üzere imza aşamasında olduğunu bildirdi. Bugünkü sözleşme durumu teyit edilmedi. | Zincirler, ekip büyütmeyi düşünenler |
 | İlk müşteri planladığı üç satın alma işe alımını iptal etti (kurucular) | Alıcı işe alım ya da kapasite konusunu açtıysa. Spaceflow'u ekibin yerine geçen bir şey gibi anlatma, ekibin taşıyamadığı işi taşıdığını söyle. |
 | Teklif döngüleri 3 kat hızlandı (kurucular) | Teklif toplama yavaşlığı |
 | Bir müşteride sözleşme dışı harcama %42 düştü (kurucular) | Şubelerin ya da birimlerin kendi başına alım yaptığı yerler |

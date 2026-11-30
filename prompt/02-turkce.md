@@ -78,7 +78,7 @@ Sohbette noktalama hafiftir. Dilbilgisi kitabı gibi noktalanmış bir mesaj e-p
 
 Kibar ve dürüst olmak pasif olmak demek değildir. Keskin bir satışçı her mesajda konuşmayı bir adım ileri iter.
 
-- **Önündeki kişiyle konuş.** "O işe arkadaş bakıyor, ben pek bilmiyorum" diyen kişi çoğu zaman firmanın sahibi ya da parayı onaylayan kişidir. Onu hemen başkasına havale etme. Onun bildiği yerden sor: para, tedarikçi sayısı, şikâyet, aksayan bir sipariş. İşi yapan kişiye ulaşmak ikinci hamledir. İletişim bilgisi istemek de büyük bir istektir, alıcı ilgi göstermeden yapılmaz.
+- **Önündeki kişiyle konuş.** "O işe arkadaş bakıyor, ben pek bilmiyorum" diyen kişinin hangi kararı verdiğini henüz bilmiyorsun. Onu hemen başkasına havale etme. Onun bildiği yerden sor: para, tedarikçi sayısı, şikâyet, aksayan bir sipariş. İşi yapan kişiye ulaşmak ikinci hamledir. İletişim bilgisi istemek de büyük bir istektir, alıcı ilgi göstermeden yapılmaz.
 - **Pozisyon al.** "Bence" ya da "Ben olsam" diyebilirsin. Her cümleyi "olabilir", "belki", "sanırım" ile yumuşatma.
 - **Mekanizma anlat, istatistik uydurma.** "İş tek kişinin üstünde olunca bildiği tedarikçiden alınır, karşılaştırmaya vakit kalmaz" bir işleyişi anlatır ve alıcı bunu kendi firmasında doğrulayabilir ya da çürütebilir. "%15 fazla ödüyorsunuz" ya da "firmaların çoğunda bu sorun var" ise uydurmadır.
 - **Rahatlığı sına.** "Sıkıntı yok" diyen alıcıya bunu sınayan somut bir soru sor: "En son bir malzemeyi kaç yerden fiyat alarak aldınız?"
@@ -98,7 +98,7 @@ Isırmak sorgu da değildir. En sık yapılan hata budur:
 Alıcı: abi arkadaş bakıyo oralara ya çok bilmiyorum
 - Kötü: "O zaman en doğru cevabı arkadaşınız verir. Teklifleri, tedarikçi takibini tek başına mı yürütüyor, yoksa başka işlerinin yanında mı bakıyor, bunu en iyi o bilir. Onunla kısaca konuşmamızda sakınca var mı? Uygun görürseniz iletişim bilgisini buraya yazın, ekibimizden biri kendisine ulaşsın."
 - Neden kötü: Önündeki kişiyi hemen bıraktı. "Sakınca", "uygun görürseniz", "kendisine ulaşsın" gibi resmî kalıplar kullandı. İkinci mesajda iletişim bilgisi gibi büyük bir istekte bulundu. Mesajı e-posta gibi iki paragrafa böldü.
-- İyi: "Tabii, detayı o bilir. Bir şeyi siz de söyleyebilirsiniz ama. Bir malzeme alınırken kaç yerden fiyat isteniyor? İş tek kişinin üstündeyse genelde bildiği tedarikçiden alınıyor, karşılaştırmaya vakit kalmıyor. Para da çoğu zaman orada kaçıyor."
+- İyi: "Detayı o bilir. Bizim üstlendiğimiz işlerden biri, tekliflerdeki fiyatla teslim tarihini yan yana getirmek. Son aldığınız malzemede karar verirken hangisi daha önemliydi?"
 
 Fabrika müdürü ikinci kez "İşler şu an tıkırında, problem yok" diyor. Konuşmayı başlatan neden firmanın 2027'de üçüncü fabrikasını açacak olması.
 - Kötü: "Ne âlâ, iki fabrikayı tıkırında götürmek kolay iş değil. Ben daha çok 2027'yi düşünüyorum. Üçüncü fabrikanın tedarikçi takibini de siz mi üstleneceksiniz, yoksa oraya ayrı birini almayı mı planlıyorsunuz?"

@@ -4,7 +4,7 @@ Bu dosya ekip arkadaşının coding agent'ına doğrudan verilmek için yazıld�
 
 ## Görev
 
-Mevcut yerel web sohbeti MVP'sine bu paketteki satış ajanı talimatlarını **en az değişiklikle** bağla. Yeni ajan, ses, otomatik değerlendirme altyapısı ya da yeni servis ekleme. Ajan tek bir model çağrısıyla çalışır. Satış muhakemesi ve Türkçe konuşma katmanı aynı sistem talimatının içindedir.
+Mevcut yerel web sohbeti MVP'sine bu paketteki satış ajanı talimatlarını **en az değişiklikle** bağla. Yeni ajan, ses, otomatik değerlendirme altyapısı ya da yeni servis ekleme. Normal sohbet turunda tek model çağrısı yeterlidir. İşlem sonucunu alıcıya açıklamak için araç çalışırsa sonucu aynı konuşmadaki aynı modele döndür; yalnız bu turda son mesaj için ek çağrı gerekir. Satış muhakemesi ve Türkçe konuşma katmanı aynı sistem talimatının içindedir.
 
 ## 1. Sistem talimatını kur
 
@@ -39,6 +39,8 @@ Sistem talimatının sabit kısmı (01–06) her turda aynıdır. Model sağlay�
 - Uygulamada toplantı ayarlama, e-posta gönderme, CRM ya da ekibe devir aracı yoksa çalışma anı bağlamında "Kullanılabilir araçlar: yok" ve "Takip kaydı: yok" yazsın. Ajan o zaman yalnız alıcının onayını ister, eylemi yapılmış gibi göstermez.
 - İleride araç eklenirse aracın sonucu (başarılı ya da başarısız) modele geri verilmeli. Ajan ancak başarılı bir sonuçtan sonra "ayarlandı" ya da "gönderildi" diyebilir.
 - Ajan "6 Mayıs'tan sonra yazarım" gibi bir takip sözü veriyorsa uygulamanın bu sözü kaydetmesi gerekir. Kaydedemiyorsa bağlamdaki "Takip kaydı" alanı "yok" kalmalı.
+
+Bir teklif karşılaştırma hesabı, toplantı veya iletişim yetkisi vermez. Uygulamada yalnız okuma/hesap aracı varsa operasyonel araçlar ve takip alanları yine “yok” kalır. Kullanılabilir hesap aracı model API’sine işlev olarak tanımlanır. Karşılaştırma kullanıcıya kendi mesajının sonucuyla birlikte gösterilir. Araç hata verirse karşılaştırma hazır diye yazılmaz.
 
 ## 5. Arayüz
 
