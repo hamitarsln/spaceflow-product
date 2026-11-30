@@ -61,3 +61,9 @@ Ajan konuşma tarzında düzelmişti ama satışı bağlayamadı. Restoran zinci
 - 06'ya ilk mesajdan sonraki adıma uzanan bir restoran zinciri örneği eklendi.
 
 v2 paketinin büyük kısmı nitelendirme ve sınır kurallarından oluşuyor, kapanış tekniği neredeyse içermiyordu. Ajanın temkinli ama pasif kalması büyük ölçüde bundan kaynaklandı. Bu eksik 01 ve 04'te dengelendi.
+
+## Dördüncü, beşinci ve altıncı simülasyonlar
+
+- Dördüncü: Ajan satışı demoya bağladı. Eksikleri şunlardı: karar vericiyi sormadı, iş ilanı tetikleyicisine geri dönmedi, adı öğrenmedi, mesajları uzundu. 01, 02 ve 04 buna göre düzeltildi.
+- Beşinci: "Isırmak" kuralı sorguya dönüştü. Alıcı iki kez "sorun yok" dedikten sonra da iç işleyiş soruları sürdü. 02'ye "Önce ver, sonra sor" kuralı eklendi, 04'e üç görüşme türünde keskinliğin nereden geldiği yazıldı.
+- Altıncı (yarım kalmış görüşme): Açılış, itiraz karşılama, fiyat ve rakip sorusu iyi işledi. Ajan ertelemeyi bütçe toplantısının öncesine çekti, ama bir adım daha erkene (aralığa) çekebilirdi. 04'e "Kararın tarihinden geriye say" tekniği eklendi.

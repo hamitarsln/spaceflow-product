@@ -40,6 +40,12 @@ Başlangıç önerisi `gpt-6.2-astra`, akıl yürütme düzeyi `medium`. Bu mode
 3. **Türkiye'de hizmet.** Spaceflow'un Türkiye'deki firmalara hizmet verip vermediği kamuya açık kaynaklarda yok. Ajan bu konuda söz vermiyor.
 4. **Devir ve takip.** İnsan ekibe devir aracı ve takip kaydı olacak mı? Yoksa ajan yalnız onay ister, "ilettim" ya da "yazarım" demez.
 
+## Durum
+
+Talimatlar altı simülasyonla sınandı. Simülasyonlarda ajanı Claude oynadı, alıcıyı da kullanıcı ya da Claude oynadı. Gerçek ajan GPT ile çalışacağı için arkadaşın MVP'de `test/senaryolar.md` içindeki senaryoları yeniden oynatmalı.
+
+Simülasyonlarda görülen ve düzeltilen sorunlar şunlar: açılışta kendini yapay zekâ diye tanıtmak, ilk geçiştirmede pes etmek, soğuk ve resmî dil, ağır noktalama, Spaceflow'u yanlış tanıtmak (restoran zincirlerini hedef dışı saymak), kime yazdığını bilmemek, satışı bağlayamamak ve fazla soru sorup sorgu gibi davranmak. Son simülasyonda ajan yarım kalmış bir görüşmeyi doğru açtı, "yeni proje istemiyoruz" itirazını iş yükü almak olarak çerçeveledi, rakip fiyatına rakam uydurmadan karşılık verdi ve ertelemeyi bütçe toplantısından önce verilecek bir fiyata bağladı. Ayrıntılar `kaynaklar/degisiklikler.md` içinde.
+
 ## Bilinen sınırlar
 
 - Türkçe katmandaki sınırlar (mesaj boyu, soru sayısı, hitap) meslek gözlemine dayanıyor, gerçek Türk satış yazışmalarından ölçülmedi. Gerçek döküm bulursanız ilk iş bu sınırları ölçmek olmalı. turkce-yazim'da Sarkaç ve Belleten yazılarıyla yapılan şeyin aynısı.

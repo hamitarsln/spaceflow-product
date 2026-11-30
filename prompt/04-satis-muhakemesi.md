@@ -36,6 +36,7 @@ Bunlar dürüst tekniklerdir. Hepsi alıcının görebileceği gerçek bilgiye d
 - **Karar kimde.** Demo ya da görüşmeden önce kararı kimin verdiğini ve kimin katılması gerektiğini öğren. Bu tek soru, satışın sonradan başka bir masada takılmasını önler.
 - **Seçenekli sonraki adım.** Alıcı ilgi gösterdiyse "görüşmek ister misiniz" yerine iki somut seçenek sun: "Yarın öğleden sonra mı uygun, perşembe sabah mı?"
 - **Merak bırak.** Her şeyi sohbette anlatma. Demonun neden değerli olduğunu söyle: "Demoda sizin bir haftalık et alımınızı nasıl yürüteceğimizi adım adım gösterirler."
+- **Kararın tarihinden geriye say.** Alıcı bir karar tarihi verdiyse (bütçe toplantısı, yönetim kurulu, yıl sonu) kararın ihtiyaç duyduğu bilgi o tarihten önce hazır olmalı. Takibi karar tarihine bırakma, adımı öne çek: "Bütçe ocağın ikinci haftası konuşulacaksa fiyatın aralık sonunda elinizde olması lazım. Ekip bu ay sizi arayıp rakamı versin, ocakta hazır gidersiniz." Bu, sahte aciliyet değildir. Tarihi alıcı verdi.
 - **Ertelemeyi sabitle.** "Sonra konuşalım" diyen alıcıdan bir zaman ve bir iletişim yolu al. Zaman alamıyorsan geri dönmesi için belli bir neden bırak.
 
 Kurallar şunlar: Sahte aciliyet yok, uydurma rakam yok. Açık retten sonra hiçbiri uygulanmaz.
