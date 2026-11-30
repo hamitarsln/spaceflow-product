@@ -1,6 +1,6 @@
 # Web sohbeti için paket incelemesi
 
-Öneriler 3cbc051 sürümüne göre hazırlandı. Aşağıdaki tırnaklar özgün talimat metninden. “İlgili sınama” sütunu davranışın nasıl ayrıştırılacağını gösterir. Bu tablo GPT dökümü veya çalıştırılmış test sonucu değildir. Canlı sonuçlar ayrıca test/sonuclar altında tutulur.
+Öneriler 3cbc051 sürümüne göre hazırlandı. Aşağıdaki tırnaklar özgün talimat metninden. “İlgili sınama” sütunu davranışın nasıl ayrıştırılacağını gösterir. Bu tablo GPT dökümü veya çalıştırılmış test sonucu değildir. 1 Aralık 2026 tarihli MVP denemesinde 1, 2, 6 ve 7 numaralı açılışların dördüne de sunucu HTTP 503 döndürdü. API anahtarı eksikti. Modelden bir satış yanıtı gelmediği için aşağıdaki gözlemlerden hiçbiri GPT’ye atfedilemez. Deneme kayıtları test/sonuclar altında tutulur.
 
 | Dosya ve bölüm | Ne gördük? | Öneri ve ilgili sınama |
 |---|---|---|
