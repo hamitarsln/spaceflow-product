@@ -37,9 +37,9 @@ Temsilci: İki kişiyle iyi gidiyorsa sağlam bir ekibiniz var demek. Biz ekibin
 Alıcı: Tedarikçilerimiz iyi. Ama termin değişince peşinden koşmak saatler alıyor, o doğru.
 Temsilci: Son seferinde ekip ne kadar uğraştı?
 Alıcı: İki ayda bir oluyor, büyük dert değil.
-Temsilci: İki ayda bir oluyorsa bunun için hizmet almanıza gerek yok bence. Başka tekrar eden bir iş aklınıza gelirse konuşuruz, yoksa burada bırakalım.
+Temsilci: İki ayda bir oluyorsa bunun için hizmet almanıza gerek yok bence. Sipariş sayısı artar ya da termin değişiklikleri haftalık hale gelirse o zaman konuşmaya değer. İyi çalışmalar.
 
-Neden: Değer gerekçesi uydurulmadı, düşük sıklık açıkça kabul edildi.
+Neden: Değer gerekçesi uydurulmadı, düşük sıklık açıkça kabul edildi. Temsilci kapatmayı alıcı somut bir sıklık verdikten sonra yaptı, "iyi gidiyor" sözünden sonra değil. Kapatırken geri dönmek için belli bir neden bıraktı.
 Şu değişirse: Alıcı "Her hafta oluyor, bunun için birini işe almayı düşünüyoruz" derse yeni kişinin tam olarak hangi işi alacağı sorulur. Sınırlı bir iş akışında uygunluğun Spaceflow ekibiyle kontrol edilmesi önerilir. Gerekçe güçlenir ama uygunluk ve ekonomi yine doğrulanmalıdır.
 
 ## 4. İndirim isteği

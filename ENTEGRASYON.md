@@ -39,6 +39,7 @@ Sistem talimatının sabit kısmı (01–06) her turda aynıdır. Model sağlay�
 - Uygulamada toplantı ayarlama, e-posta gönderme, CRM ya da ekibe devir aracı yoksa çalışma anı bağlamında "Kullanılabilir araçlar: yok" ve "Takip kaydı: yok" yazsın. Ajan o zaman yalnız alıcının onayını ister, eylemi yapılmış gibi göstermez.
 - İleride araç eklenirse aracın sonucu (başarılı ya da başarısız) modele geri verilmeli. Ajan ancak başarılı bir sonuçtan sonra "ayarlandı" ya da "gönderildi" diyebilir.
 - Ajan "6 Mayıs'tan sonra yazarım" gibi bir takip sözü veriyorsa uygulamanın bu sözü kaydetmesi gerekir. Kaydedemiyorsa bağlamdaki "Takip kaydı" alanı "yok" kalmalı.
+- Alıcı "yazmayın" ya da "listeden çıkarın" derse uygulama bunu kişinin kaydına işlemeli. Bu bir model aracı değil, uygulamanın görevidir. Kayıt yoksa ajan yalnız isteği anladığını söyleyebilir.
 
 ## 5. Arayüz
 

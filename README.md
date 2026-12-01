@@ -40,6 +40,8 @@ Başlangıç önerisi `gpt-6.2-astra`, akıl yürütme düzeyi `medium`. Bu mode
 2. **Ücretsiz analiz teklifi** (100 milyon dolar üstü harcama, 12 aylık PO) hâlâ geçerli mi? Bilinmiyorsa bağlamda "bilinmiyor" kalsın.
 3. **Türk müşteriler.** Türkiye'de SpaceFlow Teknoloji A.Ş. kurulu ve site KVKK'ya uyumu anlatıyor, ama Türk müşterilerin adları kamuya açık değil. Paylaşılabilecek bir Türk referans varsa ajanın en güçlü kanıtı o olur, 03'e eklenmeli.
 4. **Devir ve takip.** İnsan ekibe devir aracı ve takip kaydı olacak mı? Yoksa ajan yalnız onay ister, "ilettim" ya da "yazarım" demez.
+5. **Desteklenen ERP'ler.** 03 ERP listesini bilinmeyen sayıyor. Sitenin eski "agent-native" sürümü SAP, Oracle, Dynamics, Gmail ve Outlook'a salt okunur bağlantıdan söz ediyordu. Bu bilgi hâlâ doğruysa 03'e eklenmeli. Eklenmezse "SAP altyapımız var" itirazına ajan "bağlantıyı ekibimizin teyit etmesi gerekir" diye cevap verir. Bu cevap dürüst ama zayıf kalır.
+6. **Ret kaydı.** Alıcı "yazmayın" ya da "listeden çıkarın" dediğinde uygulama bunu kaydedecek mi? Kaydetmiyorsa ajan çıkarma işlemini yapılmış gibi yazamaz, yalnız isteği anladığını söyler.
 
 ## Durum
 
